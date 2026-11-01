@@ -5,6 +5,14 @@ body.publications-page .archive {
   .publication-entry { margin-bottom: 18px; padding-left: 1px; font-size: 15px; line-height: 1.55; scroll-margin-top: 24px; }
   .publication-title, .publication-authors, .publication-venue, .publication-status { display: block; }
   .publication-title { font-weight: 700; color: #233c65; }
+
+  // Published works: numbered (1, 2, ...) in place of bullets.
+  .publication-list--numbered {
+    padding-left: 28px;
+    list-style-type: decimal;
+
+    > li::marker { font-weight: 700; color: #233c65; font-variant-numeric: tabular-nums; }
+  }
   .publication-authors strong { font-weight: 600; }
   .publication-status { margin-top: 2px; font-size: 14px; font-weight: 600; color: #365773; }
 
