@@ -12,7 +12,7 @@ redirect_from:
 
 <div class="background-panel about-panel" markdown="1">
 
-I am a **Ph.D. candidate in <a href="https://www.uta.edu/academics/schools-colleges/engineering/academics/departments/cse/" target="_blank" rel="noopener noreferrer">Computer Science and Engineering</a>** at **<a href="https://www.uta.edu/" target="_blank" rel="noopener noreferrer">The University of Texas at Arlington</a>**, advised by **<a href="https://www.uta.edu/academics/faculty/profile?user=yuede.ji" target="_blank" rel="noopener noreferrer">Dr. Yuede Ji</a>**. My research focuses on the **security and trustworthiness of AI systems**, particularly AI supply-chain security, model provenance, and vulnerability propagation across base models and their derivatives.
+I am a **Ph.D. candidate in <a href="https://www.uta.edu/academics/schools-colleges/engineering/academics/departments/cse/" target="_blank" rel="noopener noreferrer">Computer Science and Engineering</a>** at **<a href="https://www.uta.edu/" target="_blank" rel="noopener noreferrer">The University of Texas at Arlington</a>**, advised by **<a href="https://www.uta.edu/academics/faculty/profile?user=mislam" target="_blank" rel="noopener noreferrer">Dr. Mohammad Islam</a>**. My research focuses on the **security and trustworthiness of AI systems**, particularly AI supply-chain security, model provenance, and vulnerability propagation across base models and their derivatives.
 
 I use **graph-based methods, static analysis, and large-scale empirical evaluations** to understand how AI models are built, adapted, and connected—and how security risks travel through those relationships. I also study prompt injection and cross-agent spillover in autonomous and multi-agent AI systems, alongside trustworthy, resource-efficient edge AI. My goal is to develop scalable, auditable, and secure AI systems throughout their development and deployment.
 
@@ -20,11 +20,11 @@ Before my doctoral studies, I worked in cybersecurity across banking, consulting
 
 </div>
 
-<p class="homepage-cv"><a class="cv-download" href="{{ '/files/CV_Academic_Shahed.pdf' | relative_url }}" target="_blank" rel="noopener noreferrer"><i class="fas fa-file-pdf" aria-hidden="true"></i><span>Download my CV</span><span class="cv-link-arrow" aria-hidden="true">&rarr;</span></a></p>
+<p class="homepage-cv"><a class="cv-download" href="{{ '/files/CV_Shahed.pdf' | relative_url }}" target="_blank" rel="noopener noreferrer"><i class="fas fa-file-pdf" aria-hidden="true"></i><span>Download my CV</span><span class="cv-link-arrow" aria-hidden="true">&rarr;</span></a></p>
 
 <h2 id="recent-updates">Recent Updates</h2>
 
-<!-- Content: CV_Academic_Shahed.pdf. Publication months and reviewer-service range supplied by Shahed; internship completion dated July 2025. -->
+<!-- Content: CV_Shahed.pdf. Publication months and reviewer-service range supplied by Shahed; internship completion dated July 2025. -->
 <div class="background-panel recent-updates">
 <section class="updates-year" aria-labelledby="updates-2026">
 <h3 id="updates-2026">2026</h3>

@@ -25,10 +25,10 @@ bundle exec jekyll build --config _config.yml,_config.local.yml --destination /p
 
 ## Where to edit
 
-- `_pages/about.md`: About Me and Recent Updates, based on `../CV_Academic_Shahed.pdf`. Announcement months were not inferred where the CV only gives a year.
+- `_pages/about.md`: About Me and Recent Updates, based on `../CV_Shahed.pdf`. Announcement months were not inferred where the CV only gives a year.
 - `_sass/_homepage.scss`: homepage layout and blue colors.
 - `_data/navigation.yml`: menu links.
-- `files/CV_Academic_Shahed.pdf`: the downloadable CV copy.
+- `files/CV_Shahed.pdf`: the downloadable CV copy.
 
 Only `about.md` owns `/`. Biography has its own `/biography/` route; `/background/` redirects there. Obsolete template pages and sample collections have been removed. The macOS filename collisions were resolved by keeping the lowercase awards and skills pages and removing the old publication collection.
 

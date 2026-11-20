@@ -7,7 +7,7 @@ body_class: homepage background-page
 ---
 
 <p class="background-summary">I support laboratory instruction, technical coursework, student consultations, and course assessments across undergraduate and graduate computer science courses at The University of Texas at Arlington.</p>
-<nav class="background-nav" aria-label="Teaching sections"><a href="{{ '/files/CV_Academic_Shahed.pdf' | relative_url }}" target="_blank" rel="noopener noreferrer">CV (PDF) <span aria-hidden="true">&rarr;</span></a></nav>
+<nav class="background-nav" aria-label="Teaching sections"><a href="{{ '/files/CV_Shahed.pdf' | relative_url }}" target="_blank" rel="noopener noreferrer">CV (PDF) <span aria-hidden="true">&rarr;</span></a></nav>
 <div class="background-panel">
 <section aria-labelledby="appointment"><h2 id="appointment">Teaching Appointment</h2>
 <dl class="background-rows">

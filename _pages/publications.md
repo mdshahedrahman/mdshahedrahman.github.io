@@ -6,9 +6,9 @@ author_profile: true
 body_class: homepage background-page publications-page
 ---
 
-<p class="background-summary">For my full research profile, see my <a href="{{ '/files/CV_Academic_Shahed.pdf' | relative_url }}" target="_blank" rel="noopener noreferrer">CV <span aria-hidden="true">&rarr;</span></a> or <a href="https://scholar.google.com/citations?user=wNZsv4wAAAAJ&amp;hl=en" target="_blank" rel="noopener noreferrer">Google Scholar profile</a>. Available papers are linked as <strong>Paper</strong>, with presentation slides and research artifacts where available. Papers awaiting upload are marked <strong>coming soon</strong>.</p>
+<p class="background-summary">For my full research profile, see my <a href="{{ '/files/CV_Shahed.pdf' | relative_url }}" target="_blank" rel="noopener noreferrer">CV <span aria-hidden="true">&rarr;</span></a> or <a href="https://scholar.google.com/citations?user=wNZsv4wAAAAJ&amp;hl=en" target="_blank" rel="noopener noreferrer">Google Scholar profile</a>. Available papers are linked as <strong>Paper</strong>, with presentation slides and research artifacts where available. Papers awaiting upload are marked <strong>coming soon</strong>.</p>
 <nav class="background-nav" aria-label="Publication sections"><a href="#publications-2026">2026</a><a href="#publications-2025">2025</a><a href="#under-review">Under Review</a></nav>
-<!-- Bibliographic details and DOI links: CV_Academic_Shahed.pdf.
+<!-- Bibliographic details and DOI links: CV_Shahed.pdf.
      Confirmed editions: https://ictai.computer.org/2026/ and https://icpr2026.org/;
      CIKM edition from the CV. Do not infer unconfirmed edition numbers or venue rankings. -->
 
@@ -32,7 +32,8 @@ body_class: homepage background-page publications-page
 <span class="publication-authors"><strong>Mohammad Shahedur Rahman</strong>, Mohammad Tahmid Bari, Md. Nasim Adnan, Arshad Parvez, and Sujit Maharjan.</span>
 <span class="publication-venue">In <em>25th IEEE International Conference on Machine Learning and Applications</em> (<strong>ICMLA 2026</strong>).</span>
 <span class="publication-links">
-<span class="publication-placeholder"><i class="fas fa-paperclip" aria-hidden="true"></i> Paper <span class="publication-availability">(coming soon)</span></span>
+<a href="https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&amp;arnumber=11760887" aria-label="Paper for AgentFuzz" target="_blank" rel="noopener noreferrer"><i class="fas fa-paperclip" aria-hidden="true"></i> Paper</a>
+
 <a href="{{ '/files/2026_ICMLA_AgentFuzz.pdf' | relative_url }}" aria-label="Presentation for AgentFuzz" target="_blank" rel="noopener noreferrer"><i class="fas fa-file-pdf" aria-hidden="true"></i> Presentation</a>
 </span>
 </li>

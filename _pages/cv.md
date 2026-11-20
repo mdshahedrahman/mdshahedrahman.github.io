@@ -10,7 +10,7 @@ redirect_from:
 ---
 
 <p class="background-summary">A summary of my education, academic appointments, and industry experience. The PDF includes my full research profile, publications, teaching, service, honors, and professional certifications.</p>
-<p><a class="cv-download" href="{{ '/files/CV_Academic_Shahed.pdf' | relative_url }}" target="_blank" rel="noopener noreferrer" aria-label="Download my CV as a PDF (opens in a new tab)"><i class="fas fa-file-pdf" aria-hidden="true"></i><span>Download my CV (PDF)</span><span class="cv-link-arrow" aria-hidden="true">&rarr;</span></a></p>
+<p><a class="cv-download" href="{{ '/files/CV_Shahed.pdf' | relative_url }}" target="_blank" rel="noopener noreferrer" aria-label="Download my CV as a PDF (opens in a new tab)"><i class="fas fa-file-pdf" aria-hidden="true"></i><span>Download my CV (PDF)</span><span class="cv-link-arrow" aria-hidden="true">&rarr;</span></a></p>
 <div class="background-panel">
 <section aria-labelledby="education"><h2 id="education">Education</h2>
 <ul class="background-list">
