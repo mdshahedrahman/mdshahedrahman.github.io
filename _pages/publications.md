@@ -87,8 +87,11 @@ body_class: homepage background-page publications-page
 <section aria-labelledby="under-review">
 <h2 id="under-review">Manuscripts under review</h2>
 <ul class="publication-list">
+{% comment %} Hidden for now (ProvCode, ChainInfer). To restore, delete this note plus the comment/endcomment lines wrapping the two entries. {% endcomment %}
+{% comment %}
 <li class="publication-entry"><span class="publication-title">ProvCode: Static Auditing of Provenance Carryover for Hugging Face Models</span><span class="publication-venue">Submitted to the IEEE/ACM International Conference on Software Engineering (<strong>ICSE 2027</strong>).</span><span class="publication-status">Under review.</span><span class="publication-links"><span class="publication-placeholder"><i class="fas fa-paperclip" aria-hidden="true"></i> Paper <span class="publication-availability">(coming soon)</span></span></span></li>
 <li class="publication-entry"><span class="publication-title">ChainInfer: Graph-Based Model Provenance Inference</span><span class="publication-venue">Submitted to <em>The Web Conference</em> (<strong>WWW</strong>).</span><span class="publication-status">Under review.</span><span class="publication-links"><span class="publication-placeholder"><i class="fas fa-paperclip" aria-hidden="true"></i> Paper <span class="publication-availability">(coming soon)</span></span></span></li>
+{% endcomment %}
 <li class="publication-entry"><span class="publication-title">SEGA-COM: Semantic-Reliability-Aware Generative Communication and Energy Allocation</span><span class="publication-venue">Submitted to the <em>IEEE International Conference on Communications</em> (<strong>ICC 2027</strong>).</span><span class="publication-status">Under review.</span><span class="publication-links"><span class="publication-placeholder"><i class="fas fa-paperclip" aria-hidden="true"></i> Paper <span class="publication-availability">(coming soon)</span></span></span></li>
 </ul>
 </section>

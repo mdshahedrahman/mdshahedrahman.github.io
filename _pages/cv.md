@@ -14,7 +14,7 @@ redirect_from:
 <div class="background-panel">
 <section aria-labelledby="education"><h2 id="education">Education</h2>
 <ul class="background-list">
-<li><strong>Ph.D. in Computer Science</strong>, The University of Texas at Arlington, Fall 2023–present. Advisor: Dr. Yuede Ji.</li>
+<li><strong>Ph.D. in Computer Science</strong>, The University of Texas at Arlington, Fall 2023–present. Advisor: Dr. Mohammad Atiqul Islam.</li>
 <li><strong>M.Sc. in Information Systems Security</strong>, Bangladesh University of Professionals, February 2018. CGPA: 4.00/4.00; Chancellor’s Gold Medal.</li>
 <li><strong>M.B.A. in Management Information Systems</strong>, University of Dhaka, December 2016.</li>
 <li><strong>B.Sc. in Computer Science and Engineering</strong>, Bangladesh University of Engineering and Technology, February 2011.</li>

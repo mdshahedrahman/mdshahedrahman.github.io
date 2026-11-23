@@ -47,6 +47,8 @@ My research models this ecosystem as a graph and develops methods to **character
 - Released public graph datasets, documentation, and a companion repository to support reproducibility.
 </article>
 
+{% comment %} Hidden for now (ProvCode, ChainInfer). To restore, delete this note plus the comment/endcomment lines wrapping the two entries. {% endcomment %}
+{% comment %}
 <article class="research-project" markdown="1">
 ### ProvCode: Static Auditing of Provenance Carryover for Hugging Face Models
 
@@ -64,6 +66,7 @@ My research models this ecosystem as a graph and develops methods to **character
 - Investigates recovery of *missing* model-to-model lineage relationships using graph topology, repository metadata, and learned representations.
 - Aims to reconstruct hidden upstream dependencies that model cards and metadata fail to declare.
 </article>
+{% endcomment %}
 
 <article class="research-project" markdown="1">
 ### Large-Scale Model Lineage Analysis
