@@ -7,12 +7,30 @@ body_class: homepage background-page publications-page
 ---
 
 <p class="background-summary">For my full research profile, see my <a href="{{ '/files/CV_Shahed.pdf' | relative_url }}" target="_blank" rel="noopener noreferrer">CV <span aria-hidden="true">&rarr;</span></a> or <a href="https://scholar.google.com/citations?user=wNZsv4wAAAAJ&amp;hl=en" target="_blank" rel="noopener noreferrer">Google Scholar profile</a>. Available papers are linked as <strong>Paper</strong>, with presentation slides and research artifacts where available. Papers awaiting upload are marked <strong>coming soon</strong>.</p>
-<nav class="background-nav" aria-label="Publication sections"><a href="#publications-2026">2026</a><a href="#publications-2025">2025</a><a href="#under-review">Under Review</a></nav>
+<nav class="background-nav" aria-label="Publication sections"><a href="#publications-2027">2027</a><a href="#publications-2026">2026</a><a href="#publications-2025">2025</a><a href="#under-review">Under Review</a></nav>
 <!-- Bibliographic details and DOI links: CV_Shahed.pdf.
      Confirmed editions: https://ictai.computer.org/2026/ and https://icpr2026.org/;
+     ICSE 2027 (49th) from the acceptance notice, December 2026;
      CIKM edition from the CV. Do not infer unconfirmed edition numbers or venue rankings. -->
 
 <div class="background-panel">
+<section aria-labelledby="publications-2027">
+<h2 id="publications-2027">2027</h2>
+<ol class="publication-list publication-list--numbered" reversed start="7">
+<li id="provcode" class="publication-entry">
+<span class="publication-title">ProvCode: Static Provenance Extraction for Verifiable Trust in the AI Supply Chain</span>
+<span class="publication-authors">Emmanuel Oseghale (Co-First Author), <strong>Mohammad Shahedur Rahman</strong> (Co-First Author), Runbang Hu, and Yuede Ji.</span>
+<span class="publication-venue">In <em>49th IEEE/ACM International Conference on Software Engineering</em> (<strong>ICSE 2027</strong>).</span>
+<span class="publication-status">To appear.</span>
+<span class="publication-links">
+{% comment %} TODO: replace both placeholders with links once the paper and slides are available. {% endcomment %}
+<span class="publication-placeholder"><i class="fas fa-paperclip" aria-hidden="true"></i> Paper <span class="publication-availability">(coming soon)</span></span>
+<span class="publication-placeholder"><i class="fas fa-file-pdf" aria-hidden="true"></i> Presentation <span class="publication-availability">(coming soon)</span></span>
+</span>
+</li>
+</ol>
+</section>
+
 <section aria-labelledby="publications-2026">
 <h2 id="publications-2026">2026</h2>
 <!-- Published works are numbered chronologically (oldest = 1). When adding a new
@@ -23,7 +41,8 @@ body_class: homepage background-page publications-page
 <span class="publication-authors"><strong>Mohammad Shahedur Rahman</strong>, Sujit Maharjan, Roya Choupani, Mohammad Tahmid Bari, Erdogan Dogdu, and Md Delwar Hossain.</span>
 <span class="publication-venue">In <em>38th IEEE International Conference on Tools with Artificial Intelligence</em> (<strong>ICTAI 2026</strong>).</span>
 <span class="publication-links">
-<span class="publication-placeholder"><i class="fas fa-paperclip" aria-hidden="true"></i> Paper <span class="publication-availability">(coming soon)</span></span>
+<a href="https://ieeexplore.ieee.org/abstract/document/11828638" aria-label="Paper for DiscoAct" target="_blank" rel="noopener noreferrer"><i class="fas fa-paperclip" aria-hidden="true"></i> Paper</a>
+
 <a href="{{ '/files/2026_ICTAI_DiscoAct.pdf' | relative_url }}" aria-label="Presentation for DiscoAct" target="_blank" rel="noopener noreferrer"><i class="fas fa-file-pdf" aria-hidden="true"></i> Presentation</a>
 </span>
 </li>
@@ -42,7 +61,7 @@ body_class: homepage background-page publications-page
 <span class="publication-authors"><strong>Mohammad Shahedur Rahman</strong>, Mohammad Tahmid Bari, Md. Nasim Adnan, and Arshad Parvez.</span>
 <span class="publication-venue">In <em>28th International Conference on Pattern Recognition</em> (<strong>ICPR 2026</strong>), Springer LNCS, vol. 16816, pp. 159–174.</span>
 <span class="publication-links">
-<a href="https://doi.org/10.1007/978-3-032-31666-0_11" aria-label="Paper for LiteAugNet" target="_blank" rel="noopener noreferrer"><i class="fas fa-paperclip" aria-hidden="true"></i> Paper</a>
+<a href="https://dl.acm.org/doi/abs/10.1007/978-3-032-31666-0_11" aria-label="Paper for LiteAugNet" target="_blank" rel="noopener noreferrer"><i class="fas fa-paperclip" aria-hidden="true"></i> Paper</a>
 
 <a href="{{ '/files/2026_ICPR_LiteAugNet.pdf' | relative_url }}" aria-label="Presentation for LiteAugNet" target="_blank" rel="noopener noreferrer"><i class="fas fa-file-pdf" aria-hidden="true"></i> Presentation</a>
 </span>
@@ -87,9 +106,8 @@ body_class: homepage background-page publications-page
 <section aria-labelledby="under-review">
 <h2 id="under-review">Manuscripts under review</h2>
 <ul class="publication-list">
-{% comment %} Hidden for now (ProvCode, ChainInfer). To restore, delete this note plus the comment/endcomment lines wrapping the two entries. {% endcomment %}
+{% comment %} Hidden for now (ChainInfer). To restore, delete this note plus the comment/endcomment lines wrapping the entry. {% endcomment %}
 {% comment %}
-<li class="publication-entry"><span class="publication-title">ProvCode: Static Auditing of Provenance Carryover for Hugging Face Models</span><span class="publication-venue">Submitted to the IEEE/ACM International Conference on Software Engineering (<strong>ICSE 2027</strong>).</span><span class="publication-status">Under review.</span><span class="publication-links"><span class="publication-placeholder"><i class="fas fa-paperclip" aria-hidden="true"></i> Paper <span class="publication-availability">(coming soon)</span></span></span></li>
 <li class="publication-entry"><span class="publication-title">ChainInfer: Graph-Based Model Provenance Inference</span><span class="publication-venue">Submitted to <em>The Web Conference</em> (<strong>WWW</strong>).</span><span class="publication-status">Under review.</span><span class="publication-links"><span class="publication-placeholder"><i class="fas fa-paperclip" aria-hidden="true"></i> Paper <span class="publication-availability">(coming soon)</span></span></span></li>
 {% endcomment %}
 <li class="publication-entry"><span class="publication-title">SEGA-COM: Semantic-Reliability-Aware Generative Communication and Energy Allocation</span><span class="publication-venue">Submitted to the <em>IEEE International Conference on Communications</em> (<strong>ICC 2027</strong>).</span><span class="publication-status">Under review.</span><span class="publication-links"><span class="publication-placeholder"><i class="fas fa-paperclip" aria-hidden="true"></i> Paper <span class="publication-availability">(coming soon)</span></span></span></li>
