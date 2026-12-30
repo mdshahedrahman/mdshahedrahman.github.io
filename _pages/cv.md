@@ -16,7 +16,7 @@ redirect_from:
 <ul class="background-list">
 <li><strong>Ph.D. in Computer Science</strong>, The University of Texas at Arlington, Fall 2023–present; all but dissertation (ABD), expected Summer 2027. Advisor: Dr. Mohammad Atiqul Islam. Dissertation: <em>Evidence-Aware Provenance and Security Analysis for Trustworthy AI Supply Chains</em>.</li>
 <li><strong>M.Sc. in Information Systems Security</strong>, Bangladesh University of Professionals, February 2018. CGPA: 4.00/4.00; Chancellor’s Gold Medal.</li>
-<li><strong>M.B.A. in Management Information Systems</strong>, University of Dhaka, December 2016.</li>
+<li><strong>M.B.A. in Management Information Systems</strong>, University of Dhaka, January 2016.</li>
 <li><strong>B.Sc. in Computer Science and Engineering</strong>, Bangladesh University of Engineering and Technology, February 2011.</li>
 </ul>
 </section>

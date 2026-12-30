@@ -14,7 +14,7 @@ excerpt: "Education, academic and industry experience, and professional certific
 <dl class="background-rows">
 <div class="background-row"><dt>Fall 2023 – Present</dt><dd><strong>Ph.D. in Computer Science — The University of Texas at Arlington, USA</strong><p>Advisor: Dr. Mohammad Islam. Status: all but dissertation (ABD), expected Summer 2027. Dissertation: <em>Evidence-Aware Provenance and Security Analysis for Trustworthy AI Supply Chains</em>.</p></dd></div>
 <div class="background-row"><dt>Feb 2018</dt><dd><strong>M.Sc. in Information Systems Security — Bangladesh University of Professionals, Bangladesh</strong><p>CGPA: 4.00/4.00. Chancellor’s Gold Medal.</p></dd></div>
-<div class="background-row"><dt>Dec 2016</dt><dd><strong>M.B.A. in Management Information Systems — University of Dhaka, Bangladesh</strong></dd></div>
+<div class="background-row"><dt>Jan 2016</dt><dd><strong>M.B.A. in Management Information Systems — University of Dhaka, Bangladesh</strong></dd></div>
 <div class="background-row"><dt>Feb 2011</dt><dd><strong>B.Sc. in Computer Science and Engineering — Bangladesh University of Engineering and Technology, Bangladesh</strong></dd></div>
 </dl>
 </section>
