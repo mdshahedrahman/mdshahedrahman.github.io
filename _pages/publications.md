@@ -6,9 +6,9 @@ author_profile: true
 body_class: homepage background-page publications-page
 ---
 
-<p class="background-summary">For my full research profile, see my <a href="{{ '/files/CV_Shahed.pdf' | relative_url }}" target="_blank" rel="noopener noreferrer">CV <span aria-hidden="true">&rarr;</span></a> or <a href="https://scholar.google.com/citations?user=wNZsv4wAAAAJ&amp;hl=en" target="_blank" rel="noopener noreferrer">Google Scholar profile</a>. Available papers are linked as <strong>Paper</strong>, with presentation slides and research artifacts where available. Papers awaiting upload are marked <strong>coming soon</strong>.</p>
+<p class="background-summary">For my full research profile, see my <a href="{{ '/files/CV_Mohammad_Shahedur_Rahman.pdf' | relative_url }}" target="_blank" rel="noopener noreferrer">CV <span aria-hidden="true">&rarr;</span></a> or <a href="https://scholar.google.com/citations?user=wNZsv4wAAAAJ&amp;hl=en" target="_blank" rel="noopener noreferrer">Google Scholar profile</a>. Available papers are linked as <strong>Paper</strong>, with presentation slides and research artifacts where available. Papers awaiting upload are marked <strong>coming soon</strong>.</p>
 <nav class="background-nav" aria-label="Publication sections"><a href="#publications-2027">2027</a><a href="#publications-2026">2026</a><a href="#publications-2025">2025</a><a href="#under-review">Under Review</a></nav>
-<!-- Bibliographic details and DOI links: CV_Shahed.pdf.
+<!-- Bibliographic details and DOI links: CV_Mohammad_Shahedur_Rahman.pdf.
      Confirmed editions: https://ictai.computer.org/2026/ and https://icpr2026.org/;
      ICSE 2027 (49th) from the acceptance notice, December 2026;
      CIKM edition from the CV. Do not infer unconfirmed edition numbers or venue rankings. -->

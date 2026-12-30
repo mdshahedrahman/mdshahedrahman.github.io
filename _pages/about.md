@@ -20,11 +20,11 @@ Before my doctoral studies, I worked in cybersecurity across banking, consulting
 
 </div>
 
-<p class="homepage-cv"><a class="cv-download" href="{{ '/files/CV_Shahed.pdf' | relative_url }}" target="_blank" rel="noopener noreferrer"><i class="fas fa-file-pdf" aria-hidden="true"></i><span>Download my CV</span><span class="cv-link-arrow" aria-hidden="true">&rarr;</span></a></p>
+<p class="homepage-cv"><a class="cv-download" href="{{ '/files/CV_Mohammad_Shahedur_Rahman.pdf' | relative_url }}" target="_blank" rel="noopener noreferrer"><i class="fas fa-file-pdf" aria-hidden="true"></i><span>Download my CV</span><span class="cv-link-arrow" aria-hidden="true">&rarr;</span></a></p>
 
 <h2 id="recent-updates">Recent Updates</h2>
 
-<!-- Content: CV_Shahed.pdf. Publication months and reviewer-service range supplied by Shahed; internship completion dated July 2025. -->
+<!-- Content: CV_Mohammad_Shahedur_Rahman.pdf. Publication months and reviewer-service range supplied by Shahed; internship completion dated July 2025. -->
 <div class="background-panel recent-updates">
 <section class="updates-year" aria-labelledby="updates-2026">
 <h3 id="updates-2026">2026</h3>

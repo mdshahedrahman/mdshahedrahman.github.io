@@ -10,11 +10,11 @@ redirect_from:
 ---
 
 <p class="background-summary">A summary of my education, academic appointments, and industry experience. The PDF includes my full research profile, publications, teaching, service, honors, and professional certifications.</p>
-<p><a class="cv-download" href="{{ '/files/CV_Shahed.pdf' | relative_url }}" target="_blank" rel="noopener noreferrer" aria-label="Download my CV as a PDF (opens in a new tab)"><i class="fas fa-file-pdf" aria-hidden="true"></i><span>Download my CV (PDF)</span><span class="cv-link-arrow" aria-hidden="true">&rarr;</span></a></p>
+<p><a class="cv-download" href="{{ '/files/CV_Mohammad_Shahedur_Rahman.pdf' | relative_url }}" target="_blank" rel="noopener noreferrer" aria-label="Download my CV as a PDF (opens in a new tab)"><i class="fas fa-file-pdf" aria-hidden="true"></i><span>Download my CV (PDF)</span><span class="cv-link-arrow" aria-hidden="true">&rarr;</span></a></p>
 <div class="background-panel">
 <section aria-labelledby="education"><h2 id="education">Education</h2>
 <ul class="background-list">
-<li><strong>Ph.D. in Computer Science</strong>, The University of Texas at Arlington, Fall 2023–present. Advisor: Dr. Mohammad Atiqul Islam.</li>
+<li><strong>Ph.D. in Computer Science</strong>, The University of Texas at Arlington, Fall 2023–present; all but dissertation (ABD), expected Summer 2027. Advisor: Dr. Mohammad Atiqul Islam. Dissertation: <em>Evidence-Aware Provenance and Security Analysis for Trustworthy AI Supply Chains</em>.</li>
 <li><strong>M.Sc. in Information Systems Security</strong>, Bangladesh University of Professionals, February 2018. CGPA: 4.00/4.00; Chancellor’s Gold Medal.</li>
 <li><strong>M.B.A. in Management Information Systems</strong>, University of Dhaka, December 2016.</li>
 <li><strong>B.Sc. in Computer Science and Engineering</strong>, Bangladesh University of Engineering and Technology, February 2011.</li>

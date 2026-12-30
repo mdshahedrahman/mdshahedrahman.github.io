@@ -13,7 +13,7 @@ body_class: homepage background-page
 <li><strong>Email:</strong> <a href="mailto:shahed.uta@gmail.com">shahed.uta@gmail.com</a></li>
 <li><strong>Affiliation:</strong> Department of Computer Science and Engineering, The University of Texas at Arlington</li>
 <li><strong>Location:</strong> Arlington, Texas, USA</li>
-<li><strong>CV:</strong> <a href="{{ '/files/CV_Shahed.pdf' | relative_url }}" target="_blank" rel="noopener noreferrer" aria-label="Download my CV as a PDF (opens in a new tab)">Download (PDF)</a></li>
+<li><strong>CV:</strong> <a href="{{ '/files/CV_Mohammad_Shahedur_Rahman.pdf' | relative_url }}" target="_blank" rel="noopener noreferrer" aria-label="Download my CV as a PDF (opens in a new tab)">Download (PDF)</a></li>
 </ul>
 </section>
 <section aria-labelledby="online"><h2 id="online">Find Me Online</h2>

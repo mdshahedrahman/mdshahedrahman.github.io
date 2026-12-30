@@ -7,7 +7,7 @@ body_class: homepage background-page
 ---
 
 <p class="background-summary">I support laboratory instruction, technical coursework, student consultations, and course assessments across undergraduate and graduate computer science courses at The University of Texas at Arlington.</p>
-<nav class="background-nav" aria-label="Teaching sections"><a href="{{ '/files/CV_Shahed.pdf' | relative_url }}" target="_blank" rel="noopener noreferrer">CV (PDF) <span aria-hidden="true">&rarr;</span></a></nav>
+<nav class="background-nav" aria-label="Teaching sections"><a href="{{ '/files/CV_Mohammad_Shahedur_Rahman.pdf' | relative_url }}" target="_blank" rel="noopener noreferrer">CV (PDF) <span aria-hidden="true">&rarr;</span></a></nav>
 <div class="background-panel">
 <section aria-labelledby="appointment"><h2 id="appointment">Teaching Appointment</h2>
 <dl class="background-rows">
@@ -26,7 +26,7 @@ body_class: homepage background-page
 </section>
 <section aria-labelledby="mentoring"><h2 id="mentoring">Mentoring &amp; Recognition</h2>
 <dl class="background-rows">
-<div class="background-row"><dt>Feb 2025</dt><dd><strong>Teaching Assistant of the Month — Department of Computer Science and Engineering, UTA</strong></dd></div>
+<div class="background-row"><dt>Feb 2025</dt><dd><strong>Teaching Assistant of the Month — Department of Computer Science and Engineering, UTA</strong><p>Selected from among 175 teaching assistants in recognition of outstanding teaching and student support.</p></dd></div>
 <div class="background-row"><dt>2023 – Present</dt><dd><strong>Undergraduate Student Mentoring</strong><p>Laboratory-based mentoring and individualized support, including programming guidance, problem-solving assistance, and assessment preparation.</p></dd></div>
 </dl>
 </section>
